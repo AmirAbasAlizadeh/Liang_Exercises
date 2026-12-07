@@ -54,20 +54,20 @@ public class Main {
         for (int i = 0; i < test.length; i++){
             test[i] = random.nextInt(100001);
         }
-        stopWatch.start();
-        for (int i = 0; i < test.length; i++) {
-            int minIndex = i;
-            for (int j = i + 1; j < test.length; j++) {
-                if (test[minIndex] > test[j]) {
-                    minIndex = j;
-                }
-            }
-            int temp = test[i];
-            test[i] = test[minIndex];
-            test[minIndex] = temp;
-        }
-        stopWatch.stop();
-        stopWatch.getElapsedTime();
+//        stopWatch.start();
+//        for (int i = 0; i < test.length; i++) {
+//            int minIndex = i;
+//            for (int j = i + 1; j < test.length; j++) {
+//                if (test[minIndex] > test[j]) {
+//                    minIndex = j;
+//                }
+//            }
+//            int temp = test[i];
+//            test[i] = test[minIndex];
+//            test[minIndex] = temp;
+//        }
+//        stopWatch.stop();
+//        stopWatch.getElapsedTime();
 
 //        Account class exercise
         Account account = new Account(1122, 20000);
@@ -78,5 +78,15 @@ public class Main {
         System.out.println(account.getMonthlyInterestRate());
         System.out.println(account.getMonthlyInterest());
         System.out.println(account.getDateCreated());
+
+        Fan fan1 = new Fan();
+        fan1.setOn(true);
+        fan1.setColor("Yellow");
+        fan1.setSpeed(3);
+        fan1.setRadius(10);
+        Fan fan2 = new Fan();
+        fan2.setSpeed(2);
+        System.out.println(fan1.toString());
+        System.out.println(fan2.toString());
     }
 }
