@@ -1,6 +1,7 @@
 import java.util.Date;
 import java.util.GregorianCalendar;
 import java.util.Random;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
@@ -79,6 +80,7 @@ public class Main {
         System.out.println(account.getMonthlyInterest());
         System.out.println(account.getDateCreated());
 
+//        Fan class exercise
         Fan fan1 = new Fan();
         fan1.setOn(true);
         fan1.setColor("Yellow");
@@ -88,5 +90,36 @@ public class Main {
         fan2.setSpeed(2);
         System.out.println(fan1.toString());
         System.out.println(fan2.toString());
+
+//        Regular polygon class exercise
+        RegularPolygon polygon1 = new RegularPolygon();
+        RegularPolygon polygon2 = new RegularPolygon(6,4);
+        RegularPolygon polygon3 = new RegularPolygon(10,6,5.6,7.8);
+        System.out.println(polygon1.getArea());
+        System.out.println(polygon1.getPerimeter());
+        System.out.println(polygon2.getArea());
+        System.out.println(polygon2.getPerimeter());
+        System.out.println(polygon3.getArea());
+        System.out.println(polygon3.getPerimeter());
+
+
+        Scanner input = new Scanner(System.in);
+        System.out.println("Enter a value: ");
+        double a = input.nextDouble();
+        System.out.println("Enter b value: ");
+        double b = input.nextDouble();
+        System.out.println("Enter c value: ");
+        double c = input.nextDouble();
+        System.out.println("Enter d value: ");
+        double d = input.nextDouble();
+        System.out.println("Enter e value: ");
+        double e = input.nextDouble();
+        System.out.println("Enter f value: ");
+        double f = input.nextDouble();
+
+        LinearEquation equation1 = new LinearEquation(a,b,c,d,e,f);
+        System.out.println(equation1.isSolvable());
+        System.out.println(equation1.getX());
+        System.out.println(equation1.getY());
     }
 }
