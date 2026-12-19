@@ -102,24 +102,69 @@ public class Main {
         System.out.println(polygon3.getArea());
         System.out.println(polygon3.getPerimeter());
 
-
+//      Linear equation exercise <-------------------------------------------------------------->
         Scanner input = new Scanner(System.in);
+//        System.out.println("Enter a value: ");
+//        double a = input.nextDouble();
+//        System.out.println("Enter b value: ");
+//        double b = input.nextDouble();
+//        System.out.println("Enter c value: ");
+//        double c = input.nextDouble();
+//        System.out.println("Enter d value: ");
+//        double d = input.nextDouble();
+//        System.out.println("Enter e value: ");
+//        double e = input.nextDouble();
+//        System.out.println("Enter f value: ");
+//        double f = input.nextDouble();
+
+//        LinearEquation equation1 = new LinearEquation(a,b,c,d,e,f);
+//        System.out.println(equation1.isSolvable());
+//        System.out.println(equation1.getX());
+//        System.out.println(equation1.getY());
+
+
+//        Exercise intersecting point <------------------------------------------------------>
+//        System.out.println("Enter X1 point: ");
+//        double x1 = input.nextDouble();
+//        System.out.println("Enter Y1 point: ");
+//        double y1 = input.nextDouble();
+//        System.out.println("Enter X2 point: ");
+//        double x2 = input.nextDouble();
+//        System.out.println("Enter Y2 point: ");
+//        double y2 = input.nextDouble();
+//        System.out.println("Enter X3 point: ");
+//        double x3 = input.nextDouble();
+//        System.out.println("Enter Y3 point: ");
+//        double y3 = input.nextDouble();
+//        System.out.println("Enter X4 point: ");
+//        double x4 = input.nextDouble();
+//        System.out.println("Enter Y4 point: ");
+//        double y4 = input.nextDouble();
+//        double a2 = y1 - y2;
+//        double b2 = x1 - x2;
+//        double e2 = (a2 * x1) - (b2 * y1);
+//        double c2 = y3 - y4;
+//        double d2 = x3 - x4;
+//        double f2 = (c2 * x3) - (d2 * y3);
+//        LinearEquation intersectingLines = new LinearEquation(a2, b2, c2, d2, e2, f2);
+//        System.out.println(intersectingLines.isSolvable());
+//        System.out.println(intersectingLines.getX());
+//        System.out.println(intersectingLines.getY());
+
         System.out.println("Enter a value: ");
         double a = input.nextDouble();
         System.out.println("Enter b value: ");
         double b = input.nextDouble();
         System.out.println("Enter c value: ");
         double c = input.nextDouble();
-        System.out.println("Enter d value: ");
-        double d = input.nextDouble();
-        System.out.println("Enter e value: ");
-        double e = input.nextDouble();
-        System.out.println("Enter f value: ");
-        double f = input.nextDouble();
-
-        LinearEquation equation1 = new LinearEquation(a,b,c,d,e,f);
-        System.out.println(equation1.isSolvable());
-        System.out.println(equation1.getX());
-        System.out.println(equation1.getY());
+        QuadraticEquations qeTest = new QuadraticEquations(a,b,c);
+        System.out.println(qeTest.getDiscriminant());
+        if (qeTest.getDiscriminant() > 0){
+            System.out.println("Has two roots: " + qeTest.root1() + "/ " + qeTest.root2());
+        } else if (qeTest.getDiscriminant() == 0){
+            System.out.println("Has one root: " + qeTest.root1());
+        } else {
+            System.out.println("Equation has no actual root!");
+        }
     }
 }
